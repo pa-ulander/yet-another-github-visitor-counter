@@ -3744,16 +3744,16 @@
         },
         {
             "name": "simple-icons/simple-icons",
-            "version": "16.39.0",
+            "version": "16.40.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/simple-icons/simple-icons.git",
-                "reference": "bc45c48635e9d453cae891be6f68c1cd665a383b"
+                "reference": "e3b386971d784df2da5144b592cdda58c4fb1c75"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/simple-icons/simple-icons/zipball/bc45c48635e9d453cae891be6f68c1cd665a383b",
-                "reference": "bc45c48635e9d453cae891be6f68c1cd665a383b",
+                "url": "https://api.github.com/repos/simple-icons/simple-icons/zipball/e3b386971d784df2da5144b592cdda58c4fb1c75",
+                "reference": "e3b386971d784df2da5144b592cdda58c4fb1c75",
                 "shasum": ""
             },
             "type": "library",
@@ -3781,7 +3781,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-11-29T01:03:05+00:00"
+            "time": "2026-12-06T06:36:29+00:00"
         },
         {
             "name": "symfony/clock",
